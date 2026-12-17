@@ -14,6 +14,7 @@ I don't like wasting time, so most of my projects start the same way: something 
 | [**ScreenshotButton**](https://github.com/Eiezerdiakinuyamediasonama/ScreenshotButton) | An Android app: a floating button that takes a screenshot in one tap, with no permission pop-up each time. | Kotlin, Android |
 | [**AutoSendCaptures**](https://github.com/Eiezerdiakinuyamediasonama/AutoSendCaptures) | New screenshots and screen recordings on my PC go to my phone's Gallery by themselves, with a Google Drive backup. | PowerShell, Windows Phone Link |
 | [**Opendroid**](https://github.com/Eiezerdiakinuyamediasonama/Opendroid) | My version of an open-source AI agent that controls an Android phone in plain language. I built it from source, locked down its permissions and fixed the screenshot-size errors that broke AI requests. | Android, AI APIs, GitHub Actions |
+| [**Jarvis**](https://github.com/Eiezerdiakinuyamediasonama/Jarvis) | My version of an open-source French voice assistant ("Hey Jarvis"). I made it answer faster, stop when I talk over it, hear a weak microphone, and open my real Windows apps. Based on sosoj92/jarvis-assistant-vocal. | Python, OpenAI speech-to-text, Claude |
 
 Each project page explains **why I built it**, what it really does, and what I learned.
 
